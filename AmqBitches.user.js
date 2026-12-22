@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Amq Bitches
 // @namespace    Daijobi + Bartolominho
-// @version      1.06
+// @version      1.07
 // @description  AutoSend Bitches to the Chat
 // @author       TheRamers & Bartolominho
 // @match        https://animemusicquiz.com/*
@@ -64,7 +64,11 @@ const comandos = {
     milasha: "Ami Aimoto",
     ellie: "Sayaka Tsuzuki",
     gracie: "Mikako Komatsu",
-    // Adicionar Mais Putas
+    // COCOA MUSIC JAPAN
+    cocoa1:"LUMIST,RebelMora,MISUZU,Emma,E12,UN,lili,YURI,UNOT,E15,TATSUYA,miku,E21,Yomi,H/M,MINA,Emma,NAO,UNSAID,JUN3,EO2,AINA,NICO,NeNe,KII,Mizuki,Sana,HUMIHUMI",
+    cocoa2:"RUMI,SHIRONEKO,Prototype-X,yokoimai,MikiInui,YOKO,YUTA,naho,YuMi,RiRi,nanakusa,Ayano,ARIA,Shino,naho,SHIHO,Ayano,RowAr,Elen,Nagi,R.S,Neru,Secret",
+    cocoa3:"Itsuki,ShioriShinomiya,MioHayase,noise,KUKU",
+  // Adicionar Mais Putas
 };
     // Não Mexer Abaixo
 function setup() {
